@@ -1,0 +1,13 @@
+VoynichEVA.ttf Font Attribution & License Notice
+================================================
+
+The embedded VoynichEVA.ttf font file included in this source archive is distributed
+unmodified from the open-source `voynich-unicode` package under the SIL Open Font
+License, Version 1.1 (https://openfontlicense.org):
+
+  Copyright (c) 2019 Rebecca Bettencourt
+  Copyright (c) 2005 Glenn Claston
+  Copyright (c) 1997 Gabriel Landini
+
+Body typography requires the open-source Libertinus (SIL OFL 1.1) and Cormorant
+Garamond (SIL OFL 1.1) font families available in standard LuaLaTeX distributions.

@@ -1,0 +1,9 @@
+scans/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+.texmf-var/
+__pycache__/
+*.pyc
