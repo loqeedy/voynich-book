@@ -7,7 +7,7 @@ Complete folio-by-folio diplomatic edition and English translation of all **227 
 
 ## Blind Proof of Genuine Decipherment
 
-Constructive sub-word tables and positional encoding rules are withheld pending a separate technical monograph, locked prior to release under a 256-bit salted `SHA-256` cryptographic pre-commitment (`dc4c9b5d3d31c7912cc31e819803819852137c7ea080a2ba3acb62ef21fe0333`, confirmed on Bitcoin in **Block `#981208`** via [`proofs/v1_1_precommitment_sha256.ots`](proofs/v1_1_precommitment_sha256.ots)). Readers can audit five independent blind falsification checks directly in **Introduction Sections I-III** (`Pages iv-vii`), **Part III** (`Pages 834-835`), and the companion [**Blind Verification & Critical-Edition Addendum (`VERIFICATION_ADDENDUM.md`)**](VERIFICATION_ADDENDUM.md) ([**typeset PDF**](proofs/voynich_ms408_v1.1_verification_addendum.pdf)):
+Constructive sub-word tables and positional encoding rules are withheld pending a separate technical monograph, locked prior to release under two 256-bit salted `SHA-256` pre-commitments: the constructive sign-table & colophon vault (`dc4c9b5d3d31c7912cc31e819803819852137c7ea080a2ba3acb62ef21fe0333`, confirmed on Bitcoin in **Block `#981208`** via [`proofs/v1_1_precommitment_sha256.ots`](proofs/v1_1_precommitment_sha256.ots)) and the self-contained offline full-pipeline reproducibility bundle (`c8f4e817a70eb2d43e4cffd33901acaf95d3addcf09830be3ab14317cbfc85b9`, [`proofs/v1_1_full_pipeline_sha256.ots`](proofs/v1_1_full_pipeline_sha256.ots)). Readers can audit five independent blind falsification checks directly in **Introduction Sections I-III** (`Pages iv-vii`), **Part III** (`Pages 834-835`), and the companion [**Blind Verification & Critical-Edition Addendum (`VERIFICATION_ADDENDUM.md`)**](VERIFICATION_ADDENDUM.md) ([**typeset PDF**](proofs/voynich_ms408_v1.1_verification_addendum.pdf)):
 
 | Blind Falsification Test | Scope & Zero-Wildcard Control | Verified Outcome |
 | :--- | :--- | :--- |
@@ -45,5 +45,6 @@ Requires `lualatex` (`Libertinus` and `Cormorant Garamond` fonts), Python 3.9+ (
 make scans && make pdf          # add `python3 fetch_beinecke_scans.py --web` first for ~53 MB web build
 sha256sum -c proofs/SHA256SUMS.txt
 ots verify proofs/v1_1_precommitment_sha256.ots
+ots verify proofs/v1_1_full_pipeline_sha256.ots
 ots verify proofs/voynich_ms408_complete_bilingual_translation_v1.1.pdf.ots
 ```
