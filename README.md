@@ -7,7 +7,7 @@ Complete folio-by-folio diplomatic edition and English translation of all **227 
 
 ## Blind Proof of Genuine Decipherment
 
-Constructive sub-word tables and positional encoding rules are withheld pending a separate technical monograph, locked prior to release under a 256-bit salted `SHA-256` cryptographic pre-commitment (`dc4c9b5d3d31c7912cc31e819803819852137c7ea080a2ba3acb62ef21fe0333`, anchored on Bitcoin via [`proofs/v1_1_precommitment_sha256.ots`](proofs/v1_1_precommitment_sha256.ots)). Readers can audit five independent blind falsification checks directly in **Introduction Sections I-III** (`Pages iv-vii`) and **Part III** at the back of the book:
+Constructive sub-word tables and positional encoding rules are withheld pending a separate technical monograph, locked prior to release under a 256-bit salted `SHA-256` cryptographic pre-commitment (`dc4c9b5d3d31c7912cc31e819803819852137c7ea080a2ba3acb62ef21fe0333`, confirmed on Bitcoin in **Block `#981208`** via [`proofs/v1_1_precommitment_sha256.ots`](proofs/v1_1_precommitment_sha256.ots)). Readers can audit five independent blind falsification checks directly in **Introduction Sections I-III** (`Pages iv-vii`), **Part III** (`Pages 834-835`), and the companion [**Blind Verification & Critical-Edition Addendum (`VERIFICATION_ADDENDUM.md`)**](VERIFICATION_ADDENDUM.md) ([**typeset PDF**](proofs/voynich_ms408_v1.1_verification_addendum.pdf)):
 
 | Blind Falsification Test | Scope & Zero-Wildcard Control | Verified Outcome |
 | :--- | :--- | :--- |
@@ -27,6 +27,7 @@ Open in any two-page spread viewer (**Two-Page Right / Cover Page** mode, enable
 | **Compact Web Reader PDF** | 849 | 53.8 MB | [**Releases (`v1.1`)**](https://github.com/loqeedy/voynich-book/releases/download/v1.1/voynich_ms408_complete_bilingual_translation_web_v1.1.pdf) | [`web_v1.1.pdf.ots`](proofs/voynich_ms408_complete_bilingual_translation_web_v1.1.pdf.ots) |
 | **Five-Folio Preview PDF** (`f1r, f3r, f71r, f80r, f99v`) | 37 | 5.1 MB | [**`preview/`**](preview/voynich_ms408_translation_preview_5folios.pdf) | [`preview.pdf.ots`](preview/voynich_ms408_translation_preview_5folios.pdf.ots) |
 | **Standalone LuaLaTeX Source (`.tar.gz`)** | - | 860 KB | [**Releases (`v1.1`)**](https://github.com/loqeedy/voynich-book/releases/download/v1.1/voynich_ms408_v1.1_latex_source.tar.gz) | [`source.tar.gz.ots`](proofs/voynich_ms408_v1.1_latex_source.tar.gz.ots) |
+| **Blind Verification & FAQ Addendum PDF** | 3 | 176 KB | [**`proofs/`**](proofs/voynich_ms408_v1.1_verification_addendum.pdf) · [**`Markdown`**](VERIFICATION_ADDENDUM.md) | [`addendum.pdf.ots`](proofs/voynich_ms408_v1.1_verification_addendum.pdf.ots) |
 
 ## Edition Apparatus & Sample Spreads
 
