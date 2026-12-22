@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone Public-Domain Yale Beinecke MS 408 IIIF Scan Downloader (Version 1.0).
+"""Standalone Public-Domain Yale Beinecke MS 408 IIIF Scan Downloader (Version 1.1).
 
 Downloads all 227 folio plates of Beinecke MS 408 from Yale University Library's
 public-domain IIIF Image API v2 into `./scans/<folio>.jpg` (stripping EXIF metadata)
